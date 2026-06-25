@@ -23,7 +23,7 @@ img {
     display: flex;
     justify-content: center;
     align-items: center;
-    color: white;
+    color: rgb(141, 106, 106);
     text-align: center;
     position: relative;
 }
